@@ -16,4 +16,7 @@ public class College extends Hostel {
 		System.out.println("1");
 	}
 
+	private void collegeAddress() {
+		System.out.println("Chennai");
+	}
 }
